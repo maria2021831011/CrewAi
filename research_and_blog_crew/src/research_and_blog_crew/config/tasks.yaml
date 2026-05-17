@@ -1,0 +1,18 @@
+report_task:
+  description: >
+    based on the input topic:{topic},generate a detailed report including
+    all the latest facts and future trends in a structured way.
+    the report whould be around 2000 words.
+  expected_output: >
+    2000 words long report on the topic:{topic}
+    
+  agent: report_generator
+
+blog_writing_task:
+  description: >
+    based on the report on {topic},create a well written and structured blog that
+    even a 5 year old can understand.the blog should be around 500 words.
+  expected_output: >
+    500 words long blog post on topic:{topic}.the blog should be well structured
+    with a creative and fun heading
+  agent: blog_writer
